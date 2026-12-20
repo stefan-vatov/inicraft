@@ -1,0 +1,11 @@
+[package]
+name = "inicraft-core"
+version.workspace = true
+edition.workspace = true
+description = "Zero-dependency Rust parser, canonical formatter, and JSON bridge for scoped INI documents"
+license.workspace = true
+repository.workspace = true
+homepage.workspace = true
+readme = "../README.md"
+keywords = ["ini", "config", "json", "formatter", "parser"]
+categories = ["config", "encoding", "parsing"]

@@ -1,0 +1,16 @@
+[package]
+name = "inicraft-cli"
+version.workspace = true
+edition.workspace = true
+description = "Zero-dependency CLI for converting, querying, and formatting scoped INI files"
+license.workspace = true
+repository.workspace = true
+homepage.workspace = true
+readme = "../README.md"
+
+[[bin]]
+name = "inicraft"
+path = "src/main.rs"
+
+[dependencies]
+inicraft-core = { path = "../inicraft-core" }
